@@ -2,17 +2,19 @@
 ### Added
 - Adding and removing PieMenu icons with drag and drop.
 - Class-oriented configuration system with automatic value parsing. Can be reused in other plugins. 
-- PieMenus are now able to handle their own local configuration.
-- Settings window displayed next to PieMenu with available icons and local settings. (Replaces section in `Configure Shortcut Composer`)
+- PieMenus are now able to handle their own local configuration with Pie settings (Replaces section in `Configure Shortcut Composer`).
+- Change PieIcon border's color when hovered in EditMode (Replaces gray indicator)
+- Allow changes to PieMenu and PieIcon size for each pie separately.
+- Separate button to enter PieMenu edit mode. Replaces clicking on PieIcon which was easy to do unintentionally.
 - Preset PieMenus tag now can be chosen directly from the Pie settings. (Replaces section in `Configure Shortcut Composer`)
 - Preset PieMenus now reload automatically when the tag content changes. (Replaces `Reload Shortcut Composer` action)
 - PieMenus now automatically change between dark/light theme when the krita theme changes between these two theme families.
 - `Cycle selection tools` action now is configured by local settings activated with a button that appears on long press (Replaces section in `Configure Shortcut Composer`)
 
 ### Fixed
-- Support tags with quote and double-quote signs
-- Make `input_adapter` package independent from the rest of the plugin to improve re-usability
-- Fix crash when picking a deleted preset with PieMenu 
+- Support tags with quote and double-quote signs.
+- Make `input_adapter` package independent from the rest of the plugin to improve re-usability.
+- Fix crash when picking a deleted preset with PieMenu.
 
 ## [1.1.1] - 2023-02-04
 ### Fixed
