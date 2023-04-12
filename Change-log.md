@@ -1,4 +1,8 @@
-## [1.2.0] - Unreleased
+## [1.2.1] - 2023-04-12
+### Fixed
+- Fixed pie menus in edit mode hiding when clicked outside on the canvas.
+
+## [1.2.0] - 2023-04-11
 ### Added
 - Adding and removing PieMenu icons with drag and drop.
 - Class-oriented configuration system with automatic value parsing. Can be reused in other plugins. 
