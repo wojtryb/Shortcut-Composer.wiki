@@ -3,6 +3,7 @@
 - [ ] configurable PieMenu colors and using theme colors by default
 - [ ] icon filtering in PieSettings scroll area
 - [ ] try to import krita's Slider QWidgets to replace comboboxes
+- [ ] check out if krita translations can be reused - use Qt's `tr` to make plugin translatable 
 
 ### 1.4 +
 - [ ] window manager to allow dynamically added popups as Instructions
