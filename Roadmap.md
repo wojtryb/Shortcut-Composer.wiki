@@ -4,8 +4,9 @@
 - [x] allow saving picked presets in .kra to get "per document" pies
 - [x] convert between "save in config" and "save in document modes"
 - [x] "save new default order" button
+- [x] "reset to default order" button
+- [x] move user documentation to github wiki and plugin programmer documentation to multiple READ.ME's in repo 
 - [ ] remember order for every preset tags, and share this between all pies
-- [ ] move user documentation to github wiki and plugin programmer documentation to multiple READ.ME's in repo 
 
 ### 1.4 +
 - [ ] PieMenu "remember mode" in which staying at dead zone picks the last chosen icon
