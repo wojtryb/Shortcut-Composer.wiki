@@ -1,7 +1,6 @@
-> **Note**
+>**Note**
+>
 > This page describes default plugin actions. More tech proficent users can extend, modify, and duplicate them by making relatively simple code changes in `actions.py` and `actions.action` files.
-
-While `Shortcut Composer` is highly configurable and extendable, the add-on comes with pre-made, plug-and-play actions:
 
 ## Pie menus:
 Pie menu is a widget displayed on the canvas while keyboard key combination is pressed. It will disappear as soon, as it is released. If the cursor was moved in a direction of an icon, it will be activated. **The action only requires hovering**. Pie menu does nothing if the cursor is not moved out of the deadzone circle.
