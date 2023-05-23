@@ -10,21 +10,21 @@ To apply the changes, press the tick button in the middle of the pie.
 ### Pie settings window
 When in edit mode, additional widget with configuration options appears next to the pie. It is divided into following tabs:
 
-#### Action values tab
+#### Values tab
 Provides a way to control what icons are displayed in the pie. One can drag and drop icons from the scrollable area to add them to the pie. Additional UX features are:
 - `Search bar` - type text to filter displayed icons
 - `Kinetic scrolling` - drag with <kbd>MMB</kbd> to scroll the area
 
 Some pies can have additional features specific the their property.
 
-#### Local settings tab
+#### Preferences tab
 Allows to control misc parameters common to every type of pie. Currently available properties are:
 - `Pie scale` - size of the pie widget
 - `Pie icon scale` - maximal size of icons in the pie
 
 Local scale properties are multiplied with the global ones in `Configure Shortcut Composer` which apply to every pie.
 
-#### Location tab
+#### Save location tab
 Allows to configure icon storage location.
 
 Each pie can operate in two `Location` modes:
