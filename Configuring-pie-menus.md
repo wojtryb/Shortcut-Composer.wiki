@@ -34,5 +34,5 @@ Each pie can operate in two `Location` modes:
 It also contains two action buttons for high level control regarding default values.
 - `Set pie values as a new default` - current pie icons become the new default.
   - For local mode, this is the set with which pie starts when new document is opened.
-  - For global mode, this is the set to which one can go back with the "Reset pie to default values" button
-- `Reset pie to default values` - resets pie icons to the default ones, which were set with the "Set pie values as a new default" button.
+  - For global mode, this is the set to which one can go back with the "Reset pie values to default" button
+- `Reset pie values to default` - resets pie icons to the default ones, which were set with the "Set pie values as a new default" button.
