@@ -1,46 +1,11 @@
 >**Note**
 >
-> This page describes default plugin actions. More tech proficent users can extend, modify, and duplicate them by making relatively simple code changes in `actions.py` and `actions.action` files.
+> This page describes default plugin actions. More tech proficient users can extend, modify, and duplicate them by making relatively simple code changes in `actions.py` and `actions.action` files.
 
 ## Pie menus:
 Pie menu is a widget displayed on the canvas while keyboard key combination is pressed. It will disappear as soon, as it is released. If the cursor was moved in a direction of an icon, it will be activated. **The action only requires hovering**. Pie menu does nothing if the cursor is not moved out of the deadzone circle.
 
-Clicking the settings button in the bottom-right corner switches into `Edit mode`, which allows to configure the pie. When clicked, the keyboard button no longer needs to be pressed to keep the pie visible. In this mode one can:
-- drag icons to change their order
-- drag icons out of the pie to remove them
-- drag icons into the pie to add them
-
-To apply the changes, press the tick button in the middle of the pie.
-
-### Pie settings window
-When in edit mode, additional widget with configuration options appears next to the pie. It is divided into following tabs:
-
-#### Action values tab
-Provides a way to control what icons are displayed in the pie. One can drag and drop icons from the scrollable area to add them to the pie. Additional UX features are:
-- `Search bar` - type text to filter displayed icons
-- `Kinetic scrolling` - drag with <kbd>MMB</kbd> to scroll the area
-
-Some pies can have additional features specific the their property.
-
-#### Local settings tab
-Allows to control misc parameters common to every type of pie. Currently available properties are:
-- `Pie scale` - size of the pie widget
-- `Pie icon scale` - maximal size of icons in the pie
-
-Local scale properties are multiplied with the global ones in `Configure Shortcut Composer` which apply to every pie.
-
-#### Location tab
-Allows to configure icon storage location.
-
-Each pie can operate in two `Location` modes:
-- `Global`- **Pie values are saved in krita settings**. Values remain the same until modified by the user. Selected values and their order is saved between sessions. This mode is meant to be used for values that remain useful regardless of which document is edited.
-- `Local` - **Pie values are saved in the .kra document**. Each new document starts with the default set of values which are can to be modified to those used in given file the most. Saved values are not lost between sessions. Switching between documents, results in pie switching the values to those saved in the active document. For resources, only resource names are stored. Saved value will be lost, when the resource is missing.
-
-It also contains two action buttons for high level control regarding default values.
-- `Set pie values as a new default` - current pie icons become the new default.
-  - For local mode, this is the set with which pie starts when new document is opened.
-  - For global mode, this is the set to which one can go back with the "Reset pie to default values" button
-- `Reset pie to default values` - resets pie icons to the default ones, which were set with the "Set pie values as a new default" button.
+For more information about personalization possibilities, read dedicated article about [configuring pie menus](https://github.com/wojtryb/Shortcut-Composer/wiki/Configuring-pie-menus).
 
 - ### Pick brush presets
   Color coded pie menus that let you pick a **brush preset**. Each pie operates in one of two modes:
@@ -67,10 +32,10 @@ It also contains two action buttons for high level control regarding default val
   Pie menu for creating a new layer with picked **blending mode**.
 
 ## Cursor trackers
-Cursor tracker is an action for switching values using cursor movement, while the keyboard key is pressed. It changes a single krita property according to the cursor movement along horizontal or vertical axis. **The action does not recognise mouse clicks, and only requires hovering**
+Cursor tracker is an action for switching values using cursor movement, while the keyboard key is pressed. It changes a single krita property according to the cursor movement along horizontal or vertical axis. **The action does not recognize mouse clicks, and only requires hovering**
 
 - ### Scroll isolated layers
-  Scrolls the layers by sliding the cursor vertically. Can be used for picking the active layer and analizing the layer stack. While the key is pressed, isolates the active layer to give better response of which layer is active.
+  Scrolls the layers by sliding the cursor vertically. Can be used for picking the active layer and analyzing the layer stack. While the key is pressed, isolates the active layer to give better response of which layer is active.
 
   | Input               | Outcome              |
   | ------------------- | -------------------- |
