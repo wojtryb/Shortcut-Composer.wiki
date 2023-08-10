@@ -1,18 +1,22 @@
-### 1.4
-- [x] grouping of enums: BlendingMode, Tool
-- [ ] pies for activating krita Actions (action controller)
-- [x] PieMenu "remember mode" in which staying at dead zone picks the last chosen icon
-- [x] configurable PieMenu colors and using theme colors by default
-- [ ] make the plugin translatable with Qt's `tr` (ideally reusing existing translations when possible)
-
-### 1.5+
-- [ ] widget for creating numeric pie icons
-- [ ] settings for MultipleAssignment, TemporaryKeys, and MouseTrackers using drag&drop and scroll area
+### 1.5
+- [ ] slider instead of spinbox for pie opacity and some other settings
+- [ ] unify pie settings, so that enum pies also can have tag mode
+- [ ] widget for creating numeric pie icons (new pie for picking specific zoom levels?)
 - [ ] display icon of current value from which user can drag and drop into the pie
 ---
+- [ ] bugfix: stop making pie settings taller when pie is upscaled
+- [ ] bugfix: prevent active pie being displayed after entering edit mode (timer race?)
 
-- [ ] try to import krita's Slider QWidgets to replace comboboxes
-- [ ] window manager to allow dynamically added popups as Instructions
+
+### 1.6+
+- [ ] <kbd>ctrl+scroll</kbd> on ScrollArea to change amount of labels in a row 
 - [ ] click with RMB in ScrollArea to add or remove label from the Pie
-
+---
+- [ ] settings with ScrollArea for MultipleAssignment
+- [ ] settings with ScrollArea for TemporaryKeys
+- [ ] settings with ScrollArea for MouseTrackers
+---
+- [ ] window manager which properly moves pie, its settings and future windows
+- [ ] button bar under the pie with (for now) hardcoded actions (like deselect in selection)
+- [ ] make the button bar configurable
 
