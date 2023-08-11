@@ -3,7 +3,7 @@
 - [ ] unify pie settings, so that enum pies also can have tag mode
 - [ ] widget for creating numeric pie icons (new pie for picking specific zoom levels?)
 - [ ] display icon of current value from which user can drag and drop into the pie
----
+- [ ] save previously selected pie label in settings
 - [ ] bugfix: stop making pie settings taller when pie is upscaled
 - [ ] bugfix: prevent active pie being displayed after entering edit mode (timer race?)
 
