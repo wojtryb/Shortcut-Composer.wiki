@@ -125,3 +125,12 @@ Multiple assignment is an action which cycles between multiple values of single 
   Pressing a key temporarily activates the `preserve alpha` mode which gets turned off after the key is released. Short key presses allow to permanently toggle between those two states.
 
   Currently predefined values cannot be modified without editing plugin code.
+
+## Rotation selectors
+Rotation selector is a widget displayed on the canvas while keyboard key combination is pressed. It will disappear as soon, as it is released. This is a dedicated action for changing properties being angles in 0°-360° range. Rotation selector can pick both precise angles as well as common values like 15°, 30°.
+
+- ### Rotate brush
+Allows to change rotation of the current brush preset. Rotation is counterclockwise with the 0° being on the right.
+
+- ### Rotate canvas
+Allows to change rotation of the canvas. Rotation is clockwise with the 0° being on the top.
