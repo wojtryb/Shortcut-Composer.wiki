@@ -4,9 +4,9 @@
 - [ ] widget for creating numeric pie icons (new pie for picking specific zoom levels?)
 - [ ] display icon of current value from which user can drag and drop into the pie
 - [ ] save previously selected pie label in settings
+- [ ] non-linear MouseTrackers for properties like zoom
 - [ ] bugfix: stop making pie settings taller when pie is upscaled
 - [ ] bugfix: prevent active pie being displayed after entering edit mode (timer race?)
-
 
 ### 1.6+
 - [ ] <kbd>ctrl+scroll</kbd> on ScrollArea to change amount of labels in a row 
